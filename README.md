@@ -1,0 +1,134 @@
+# Enterprise AI Architecture Portfolio
+
+A curated collection of production-grade reference architectures demonstrating enterprise agentic AI, integration patterns, and governance frameworks.
+
+Built for the Workday Principal Partner Enterprise Architect role and designed to showcase deep platform architecture skills to CTO-level audiences.
+
+---
+
+## Projects
+
+### 1. Enterprise Agent Orchestrator
+**Repo:** [enterprise-agent-orchestrator](https://github.com/mmoideen/enterprise-agent-orchestrator)
+
+A production-ready reference architecture for orchestrating specialized AI agents (HR, Finance, IT, Compliance) across an enterprise with explicit governance layers.
+
+**Key capabilities:**
+- Agent registry with approval workflows and version pinning
+- Temporal workflow orchestration with automatic rollback
+- MCP and A2A cross-platform agent integration patterns
+- Policy-as-code governance engine with PII detection
+- Risk scoring and audit trails for compliance
+
+**Tech stack:** Python 3.12, FastAPI, Temporal, PostgreSQL, Redis, Docker, Terraform
+
+**Status:** Complete
+
+---
+
+### 2. Unified Data Cloud Integration Playbook
+**Repo:** *in progress*
+
+An open-source technical playbook and reference implementation for building a unified data cloud spanning HCM, Finance, and AI data flows.
+
+**Key capabilities:**
+- Canonical data model with dbt transformations
+- MCP servers exposing structured data to agents
+- ETL/ELT pipelines with data quality gates
+- Partner accelerator template system
+- Architecture Decision Records and integration patterns
+
+**Tech stack:** Python, dbt, PostgreSQL, MCP SDK, Docker
+
+**Status:** In progress
+
+---
+
+### 3. Field Service Agent Platform
+**Repo:** *planned*
+
+An agentic platform for workforce management and field service operations.
+
+**Key capabilities:**
+- Dispatch optimization, warranty triage, technician scheduling agents
+- Integration with external systems via MCP
+- React-based operations dashboard with human-in-the-loop overrides
+- Reference architecture for broader enterprise ecosystem fit
+
+**Tech stack:** Python, FastAPI, React, Temporal, PostgreSQL
+
+**Status:** Planned
+
+---
+
+### 4. AI Compliance & Risk Governance Framework
+**Repo:** *planned*
+
+A comprehensive framework for governing AI agents in regulated enterprise environments.
+
+**Key capabilities:**
+- Policy-as-code engine for agent behavior constraints
+- Automated compliance checkpoints (PII, bias, output validation)
+- Risk scoring matrix for agent deployments
+- SIEM and audit system integration hooks
+- Sample policies for HR, Finance, and IT use cases
+
+**Tech stack:** Python, Open Policy Agent, PostgreSQL, Docker
+
+**Status:** Planned
+
+---
+
+### 5. Partner Solution Accelerator Template System
+**Repo:** *planned*
+
+A meta-project. The infrastructure of infrastructure for rapidly spinning up enterprise-grade, partner-owned solutions.
+
+**Key capabilities:**
+- Terraform / AWS CDK modules for compliant multi-tenant deployments
+- CI/CD pipeline templates with security scanning and compliance gates
+- Demo environment provisioning with seeded data
+- Architecture diagram generation from code (C4 model, Mermaid)
+- Example solution built on top of the accelerator
+
+**Tech stack:** Terraform, AWS CDK, Python, Docker, GitHub Actions
+
+**Status:** Planned
+
+---
+
+## About This Portfolio
+
+Each project in this portfolio is designed to be:
+
+1. **Production-grade.** Not a toy demo. Real error handling, observability, and security patterns.
+2. **Referenceable.** Clear architecture decisions documented with ADRs.
+3. **Runnable.** `docker compose up` gets you a working local stack.
+4. **CTO-readable.** READMEs focus on outcomes, risk posture, and architectural implications, not feature lists.
+
+## Architecture Themes Across All Projects
+
+| Theme | How It Shows Up |
+|-------|----------------|
+| **Agent Orchestration** | Temporal workflows, MCP adapters, cross-agent coordination |
+| **Governance by Design** | Policy engines, audit trails, RBAC, PII detection |
+| **Integration Authority** | MCP servers, A2A patterns, canonical data models |
+| **Partner-Ready IP** | Reusable templates, Terraform modules, CI/CD pipelines |
+| **Enterprise Discipline** | Type safety, test coverage, ADRs, runbooks |
+
+## Quick Start
+
+```bash
+# Clone any project
+git clone https://github.com/mmoideen/enterprise-agent-orchestrator.git
+cd enterprise-agent-orchestrator
+make dev-setup
+make test
+make run
+```
+
+## Contact
+
+Built by Manish Moideen.
+
+If you are evaluating this portfolio for a role, start with Project 1. It contains the most complete demonstration of enterprise architecture thinking.
