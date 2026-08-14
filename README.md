@@ -46,19 +46,21 @@ An open-source technical playbook and reference implementation for building a Wo
 ---
 
 ### 3. Field Service Agent Platform
-**Repo:** *planned*
+**Repo:** [field-service-agent-platform](https://github.com/mmoideen/field-service-agent-platform)
 
-An agentic platform for workforce management and field service operations.
+An agentic platform for workforce management and field service operations. Demonstrates domain-specific AI agents optimizing dispatch, warranty triage, technician scheduling, and parts procurement with human-in-the-loop governance.
 
 **Key capabilities:**
-- Dispatch optimization, warranty triage, technician scheduling agents
-- Integration with external systems via MCP
-- React-based operations dashboard with human-in-the-loop overrides
-- Reference architecture for broader enterprise ecosystem fit
+- 4 specialized agents: Dispatch Optimizer, Warranty Triage, Parts Procurement, Technician Scheduler
+- React operations dashboard with real-time WebSocket updates
+- Human-in-the-loop override on every agent decision with reason tracking
+- Agent confidence scoring and plain-language reasoning
+- MCP integration architecture for external systems (CRM, inventory, calendar)
+- Dark theme, responsive UI with Tailwind CSS
 
-**Tech stack:** Python, FastAPI, React, Temporal, PostgreSQL
+**Tech stack:** Python 3.12, FastAPI, React 18 + TypeScript, Tailwind CSS, PostgreSQL, Redis, Docker, Terraform
 
-**Status:** Planned
+**Status:** Complete
 
 ---
 
