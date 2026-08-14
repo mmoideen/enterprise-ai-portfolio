@@ -27,20 +27,21 @@ A production-ready reference architecture for orchestrating specialized AI agent
 ---
 
 ### 2. Unified Data Cloud Integration Playbook
-**Repo:** *in progress*
+**Repo:** [unified-data-cloud-playbook](https://github.com/mmoideen/unified-data-cloud-playbook)
 
-An open-source technical playbook and reference implementation for building a unified data cloud spanning HCM, Finance, and AI data flows.
+An open-source technical playbook and reference implementation for building a Workday-like unified data cloud. It demonstrates how HCM, Finance, and AI data flows through a single connected model, exposed via MCP servers to agents.
 
 **Key capabilities:**
-- Canonical data model with dbt transformations
-- MCP servers exposing structured data to agents
-- ETL/ELT pipelines with data quality gates
-- Partner accelerator template system
-- Architecture Decision Records and integration patterns
+- Canonical data model with dbt transformations and SCD Type 2 support
+- 3 MCP servers (Employee, Finance, Analytics) with JSON Schema validation
+- ETL/ELT pipelines with Pydantic validation and data quality gates
+- Graph-based data lineage tracking
+- Partner accelerator template system (clone, customize, deploy)
+- Terraform modules for AWS RDS deployment
 
-**Tech stack:** Python, dbt, PostgreSQL, MCP SDK, Docker
+**Tech stack:** Python 3.12, dbt, PostgreSQL, MCP SDK, Pydantic, Docker, Terraform
 
-**Status:** In progress
+**Status:** Complete
 
 ---
 
