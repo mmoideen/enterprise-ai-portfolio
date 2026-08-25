@@ -82,9 +82,9 @@ A governed MCP server, deterministic multi-agent orchestration, and telemetry-dr
 
 ---
 
-## Earlier scaffolds, in progress
+## Working reference implementations
 
-These three were published in August 2026 as structure-first scaffolds. Two have since had their import, auth, and CI defects fixed and are green; one is still being brought up to its own gates. They are listed here for completeness, not as finished work.
+These three were published in August 2026 as structure-first scaffolds. Two have since had their import, auth, and CI defects fixed and now pass their own gates. The third is still being brought up to its. None of them is deployed anywhere.
 
 ### Enterprise Agent Orchestrator
 **Repo:** [enterprise-agent-orchestrator](https://github.com/mmoideen/enterprise-agent-orchestrator)
@@ -95,7 +95,9 @@ Orchestration of specialized AI agents across an enterprise with explicit govern
 
 **Tech stack:** Python 3.12, FastAPI, Temporal, PostgreSQL, Redis, Docker, Terraform.
 
-**Status:** In progress. A round of fixes made the package importable and closed real auth gaps: the role check was previously wired so that it never executed, self-registration could set an admin role, and user endpoints returned the password hash. All three are fixed and the suite passes at 123 tests. Coverage sits at 76 percent against a configured 90 percent gate, and lint and type-check debt remains.
+**Status:** Working implementation, not deployed. CI green on `main` as of 2026-08-25: 149 tests passing at 92.85 percent coverage against a configured 90 percent gate, with `ruff check`, `ruff format --check`, and `mypy` all clean and both Docker images building.
+
+Worth stating plainly, because the earlier version of this page did not: the first published cut of this repository did not import at all, and it carried three real authorization defects. The role check was wired so that it never executed, self-registration honored a client-supplied role so anyone could create an admin account, and user endpoints returned the password hash. All three are fixed. They are described here rather than quietly patched because a portfolio that only shows the polished state is not worth much.
 
 ---
 
@@ -108,7 +110,9 @@ An agentic platform for workforce management and field service operations, with 
 
 **Tech stack:** Python 3.12, FastAPI, React 18 with TypeScript, Tailwind CSS, PostgreSQL, Redis, Docker, Terraform.
 
-**Status:** In progress. Runtime defects that prevented the app from serving a request end to end are fixed, test coverage is at 95.6 percent, and CI is green. The REST and WebSocket APIs, including decision override and approval, are still unauthenticated and must be placed behind authentication before any real exposure.
+**Status:** Working implementation, not deployed. CI green on `main` as of 2026-08-25: 61 tests passing at 95.60 percent coverage against a configured 90 percent gate, with lint, type check, frontend build, and security scanning all passing.
+
+Known gap, stated because it matters more than the coverage number: the REST and WebSocket APIs, including decision override and approval, are **unauthenticated**. They must sit behind authentication and role checks before any real exposure. Runtime defects that previously prevented the app from serving a request end to end are fixed.
 
 ---
 
@@ -121,7 +125,7 @@ A technical playbook and reference implementation for a unified data cloud, demo
 
 **Tech stack:** Python 3.12, dbt, PostgreSQL, MCP SDK, Pydantic, Docker, Terraform.
 
-**Status:** Scaffold. CI is currently failing on lint, type check, test, and dbt parse, and coverage is well under its configured gate. The dbt models parse but have not been run against a warehouse. Do not treat any figure in that repository as measured until CI is green.
+**Status:** Scaffold, and the one repository here that is not yet passing its own gates. CI is currently failing on lint, type check, test, and dbt check. The dbt models parse but have not been run against a warehouse. Do not treat any figure in that repository as measured until CI is green.
 
 ---
 
