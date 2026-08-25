@@ -64,7 +64,24 @@ An agentic platform for workforce management and field service operations. Demon
 
 ---
 
-### 4. AI Compliance & Risk Governance Framework
+### 4. Enterprise Agentic AI Platform Suite
+**Repo:** [enterprise-agentic-ai-suite](https://github.com/mmoideen/enterprise-agentic-ai-suite)
+
+Three modules answering the three questions enterprises ask before letting agents near a system of record: a governed MCP server (trust), a deterministic multi-agent orchestrator with a human approval gate (process), and a telemetry-driven cost forecaster (economics).
+
+**Key capabilities:**
+- Zero-trust enforcement at the tool layer: JWT to role to scope to row to field, with per-role redaction and audit trails
+- Typed A2A envelopes routed between specialist Claude agents, with a persisted human-in-the-loop approval gate
+- Seat-scaled spend forecasts, cache scenarios, and rate-limit analysis from recorded run telemetry, every figure provenance-tagged
+- Committed real-run artifacts (approved and denied paths) so every test and forecast runs offline
+
+**Tech stack:** Python 3.12, MCP SDK, Claude Agent SDK, Starlette, Pydantic, PyJWT, uv
+
+**Status:** Complete
+
+---
+
+### 5. AI Compliance & Risk Governance Framework
 **Repo:** *planned*
 
 A comprehensive framework for governing AI agents in regulated enterprise environments.
@@ -82,7 +99,7 @@ A comprehensive framework for governing AI agents in regulated enterprise enviro
 
 ---
 
-### 5. Partner Solution Accelerator Template System
+### 6. Partner Solution Accelerator Template System
 **Repo:** *planned*
 
 A meta-project. The infrastructure of infrastructure for rapidly spinning up enterprise-grade, partner-owned solutions.
